@@ -4,3 +4,7 @@
   object-fit: cover;
   display: block;
 }
+
+.popup__image[src$=".svg" i] {
+  width: 75vw;
+}
